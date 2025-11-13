@@ -1,0 +1,81 @@
+.box-left {
+  display: inline;
+  width: 50%;
+  margin: 0px 0px 0px 0px;
+  box-sizing: border-box;
+  float: left;
+}
+
+.box-right {
+  display: inline;
+  width: 50%;
+  margin: 0px 0px 0px 0px;
+  box-sizing: border-box;
+  float: right;
+}
+
+.text-box-left {
+  text-align: left;
+  margin: 0;
+  padding: 0;
+}
+
+.text-box-right {
+  color: #15395e;
+  text-align: right;
+  margin: 0;
+  padding: 0;
+}
+
+.text-center2 {
+  color: #1c1e20;
+  text-align: center;
+}
+
+.data-1{
+  width: fit-content;
+}
+
+.text-contrato {
+  font-family: 'Times New Roman', Times, serif;
+  font-size:  x-large;
+  color: #042f57;
+  text-align: center;
+  margin-top: 3px;
+  padding: 0;
+}
+
+.text-pie-tabla {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: large;
+  color: #000c50;
+  text-align: right;
+  margin-top: 3px;
+  padding: 0;
+}
+
+.border-text{
+  border: #34495e solid 1px;
+}
+
+.deuda{
+  background-color: rgba(255, 0, 0, 0.365);
+}
+
+.pago{
+  background-color: rgba(0, 128, 0, 0.365);
+}
+
+.titulo{
+  background-color: rgba(76, 90, 97, 0.808);
+}
+
+.text-table{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.text-titulo{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: medium;
+  color: #000000;
+}

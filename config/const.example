@@ -1,0 +1,20 @@
+<?php
+# ROUTE
+const SERVER = "jumpdaedalus.com";
+const PROJECT = "/demonstratives/cobranza";
+
+
+# ROUTE DATABASE
+const SERVER_DB = "localhost";
+const USER_DB  = "jumpdaed";
+const PASS_DB = "Dani.147";
+const NAME_DB = "jumpdaed_cobranza";
+
+//ROUTE PRINCIPAL APP
+const URI = "https://" . SERVER . PROJECT;
+const URL_APP = URI . "/app/";
+const URL_ASSETS  = URI . "/assets/";
+//const URI2 = "/proyecto/config/";
+//const URL_SETTING  = ("http://". SERVER.URI2);
+
+
