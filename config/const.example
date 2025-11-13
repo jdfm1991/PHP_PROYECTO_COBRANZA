@@ -1,20 +1,21 @@
 <?php
 # ROUTE
-const SERVER = "jumpdaedalus.com";
-const PROJECT = "/demonstratives/cobranza";
-
+const SERVER = "localhost";
+const PROJECT = "/cobranza";
 
 # ROUTE DATABASE
 const SERVER_DB = "localhost";
-const USER_DB  = "jumpdaed";
-const PASS_DB = "Dani.147";
-const NAME_DB = "jumpdaed_cobranza";
+const USER_DB  = "root";
+const PASS_DB = "20975144";
+const NAME_DB = "proyecto_app_cobranza";
 
 //ROUTE PRINCIPAL APP
-const URI = "https://" . SERVER . PROJECT;
-const URL_APP = URI . "/app/";
-const URL_ASSETS  = URI . "/assets/";
-//const URI2 = "/proyecto/config/";
-//const URL_SETTING  = ("http://". SERVER.URI2);
+const URI = "http://" . SERVER . PROJECT;
+const URL_APP = URI . "/app";
+const URL_ASSETS  = URI . "/assets";
 
 
+define("PATH_APP", $_SERVER['DOCUMENT_ROOT'] . PROJECT . "/app");
+define("PATH_ASSETS", $_SERVER['DOCUMENT_ROOT'] . PROJECT . "/assets");
+define("PATH_CONFIG", $_SERVER['DOCUMENT_ROOT'] . PROJECT . "/config");
+define("PATH_VENDOR", $_SERVER['DOCUMENT_ROOT'] . PROJECT . "/vendor");
